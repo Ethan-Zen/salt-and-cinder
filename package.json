@@ -1,0 +1,8 @@
+{
+  "name": "salt-and-cinder",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A turn-based tactics game on a drowning causeway, played in the browser from static files.",
+  "license": "MIT"
+}

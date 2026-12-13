@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salt &amp; Cinder — the drowned causeway</title>
+<link rel="stylesheet" href="./src/ui/look.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <b>SALT &amp; CINDER</b>
+      <span>the drowned causeway</span>
+    </div>
+    <div id="topstats">
+      <div class="stat" id="roundStat"><i>ROUND</i><b id="roundValue">1</b><em id="roundMax">of 8</em></div>
+      <div class="stat" id="tideStat"><i>TIDE</i><b id="tideValue">I</b><em id="tideNote">rising</em></div>
+      <div class="stat" id="bellStat"><i>BELL</i><b id="bellValue">30</b><em id="bellNote">rings</em></div>
+      <div class="stat" id="squadStat"><i>SQUAD</i><b id="squadValue">4</b><em id="squadNote">standing</em></div>
+    </div>
+  </header>
+
+  <main id="layout">
+    <section id="boardWrap">
+      <canvas id="board" width="900" height="700" aria-label="Tactical grid: your squad on the left, the drowned on the bell platform at the right"></canvas>
+      <div id="hint"><b id="hintHead">Choose a unit</b><span id="hintText">Click a saltwatch figure to see where it can walk and strike.</span></div>
+    </section>
+
+    <aside id="panel">
+      <section class="card" id="objectiveCard">
+        <h2>The bell must fall</h2>
+        <div id="objectiveBody"></div>
+      </section>
+
+      <section class="card" id="tideCard">
+        <h2>Tide clock</h2>
+        <div id="tideMeter"></div>
+        <div id="tideBody"></div>
+      </section>
+
+      <section class="card" id="queueCard">
+        <h2>Turn order</h2>
+        <ol id="queueList"></ol>
+      </section>
+
+      <section class="card" id="unitCard">
+        <h2 id="unitName">No unit chosen</h2>
+        <div id="unitBody"></div>
+      </section>
+
+      <section id="actions">
+        <button id="btnAct" type="button" disabled>Strike</button>
+        <button id="btnAbility" type="button" disabled>Art</button>
+        <button id="btnWait" type="button" disabled>Wait</button>
+      </section>
+    </aside>
+  </main>
+
+  <div id="overlay" hidden>
+    <div id="overlayCard">
+      <p id="overlayKicker">the causeway</p>
+      <h1 id="overlayTitle">Salt &amp; Cinder</h1>
+      <p id="overlayBody"></p>
+      <button id="overlayBtn" type="button">Take the causeway</button>
+    </div>
+  </div>
+  <p id="live" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
